@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 
 [![x-cmd/install — dbx Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/dbx.svg?lang=zh)](https://x-cmd.com/install/dbx)
 
@@ -14,15 +14,15 @@ x install dbx
 
 ## 代码洞察
 
-合计: **2,177,755** 行代码（覆盖前 5 种语言、共 **6625** 个文件）。
+合计: **2,181,618** 行代码（覆盖前 5 种语言、共 **6634** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 928,037 | 35,291 | 83,384 | 4028 |
-| Rust | 816,185 | 40,389 | 59,047 | 1206 |
+| TypeScript | 931,205 | 35,397 | 83,675 | 4035 |
+| Rust | 816,904 | 40,388 | 59,108 | 1207 |
 | Go | 206,565 | 8,102 | 15,587 | 460 |
 | Java | 111,160 | 2,710 | 10,188 | 317 |
-| Vue | 31,486 | 374 | 1,808 | 614 |
+| Vue | 31,558 | 374 | 1,811 | 615 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install dbx
 ## 发布
 
 - **最新版本**: `v0.6.77-beta.20261129.1` (2026-11-28)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 44 个
 
 ## 流行度
 
-- **Star**: 31,914 · **Fork**: 2,906 · **开放 issue**: 9,573 · **贡献者**: 439
+- **Star**: 32,091 · **Fork**: 2,931 · **开放 issue**: 9,610 · **贡献者**: 443
 
 ## 累计统计
 
-- **发布数**: 462 · **已合并 PR**: 5477 · **开放 PR**: 234 · **已关闭 issue**: 7834 · **开放 issue**: 1739 · **提交数**: 10206
+- **发布数**: 462 · **已合并 PR**: 5507 · **开放 PR**: 244 · **已关闭 issue**: 7853 · **开放 issue**: 1757 · **提交数**: 10240
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 58 | 689 | 154 | 535 | 524 | 1071 |
-| last60d | 2026-10-01 | 99 | 1987 | 203 | 1603 | 1006 | 2541 |
-| 90d | 2026-09-01 | 99 | 3182 | 222 | 3053 | 1325 | 4048 |
-| last180d | 2026-06-03 | 100 | 5356 | 234 | 7279 | 1735 | 8499 |
-| 360d | 2025-12-05 | 100 | 5473 | 234 | 7834 | 1739 | 10312 |
-| last720d | 2024-12-10 | 100 | 5473 | 234 | 7834 | 1739 | 10206 |
+| 30d | 2026-11-01 | 58 | 714 | 163 | 548 | 537 | 1107 |
+| last60d | 2026-10-02 | 99 | 2000 | 213 | 1603 | 1020 | 2577 |
+| 90d | 2026-09-02 | 99 | 3167 | 232 | 3009 | 1321 | 4084 |
+| last180d | 2026-06-04 | 100 | 5384 | 244 | 7262 | 1750 | 8535 |
+| 360d | 2025-12-06 | 100 | 5503 | 244 | 7853 | 1757 | 10348 |
+| last720d | 2024-12-11 | 100 | 5503 | 244 | 7853 | 1757 | 10240 |
 
 ## Release 资产
 
@@ -113,4 +113,4 @@ dbx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:00:25Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:08:58Z._

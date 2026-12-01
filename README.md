@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 
 [![x-cmd/install — dbx Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/dbx.svg)](https://x-cmd.com/install/dbx)
 
@@ -14,15 +14,15 @@ x install dbx
 
 ## Code insight
 
-Total: **2,177,755** lines of code across **6625** files in the top 5 languages.
+Total: **2,181,618** lines of code across **6634** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 928,037 | 35,291 | 83,384 | 4028 |
-| Rust | 816,185 | 40,389 | 59,047 | 1206 |
+| TypeScript | 931,205 | 35,397 | 83,675 | 4035 |
+| Rust | 816,904 | 40,388 | 59,108 | 1207 |
 | Go | 206,565 | 8,102 | 15,587 | 460 |
 | Java | 111,160 | 2,710 | 10,188 | 317 |
-| Vue | 31,486 | 374 | 1,808 | 614 |
+| Vue | 31,558 | 374 | 1,811 | 615 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,177,755** lines of code across **6625** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.6.77-beta.20261129.1` (2026-11-28)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 31,914 · **Forks**: 2,906 · **Open issues**: 9,573 · **Contributors**: 439
+- **Stars**: 32,091 · **Forks**: 2,931 · **Open issues**: 9,610 · **Contributors**: 443
 
 ## Totals (cumulative)
 
-- **Releases**: 462 · **Merged PRs**: 5477 · **Open PRs**: 234 · **Closed issues**: 7834 · **Open issues**: 1739 · **Commits**: 10206
+- **Releases**: 462 · **Merged PRs**: 5507 · **Open PRs**: 244 · **Closed issues**: 7853 · **Open issues**: 1757 · **Commits**: 10240
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 58 | 689 | 154 | 535 | 524 | 1071 |
-| last60d | 2026-10-01 | 99 | 1987 | 203 | 1603 | 1006 | 2541 |
-| 90d | 2026-09-01 | 99 | 3182 | 222 | 3053 | 1325 | 4048 |
-| last180d | 2026-06-03 | 100 | 5356 | 234 | 7279 | 1735 | 8499 |
-| 360d | 2025-12-05 | 100 | 5473 | 234 | 7834 | 1739 | 10312 |
-| last720d | 2024-12-10 | 100 | 5473 | 234 | 7834 | 1739 | 10206 |
+| 30d | 2026-11-01 | 58 | 714 | 163 | 548 | 537 | 1107 |
+| last60d | 2026-10-02 | 99 | 2000 | 213 | 1603 | 1020 | 2577 |
+| 90d | 2026-09-02 | 99 | 3167 | 232 | 3009 | 1321 | 4084 |
+| last180d | 2026-06-04 | 100 | 5384 | 244 | 7262 | 1750 | 8535 |
+| 360d | 2025-12-06 | 100 | 5503 | 244 | 7853 | 1757 | 10348 |
+| last720d | 2024-12-11 | 100 | 5503 | 244 | 7853 | 1757 | 10240 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for dbx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:00:24Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:08:57Z._
