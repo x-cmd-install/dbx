@@ -14,15 +14,15 @@ x install dbx
 
 ## Code insight
 
-Total: **2,225,734** lines of code across **6731** files in the top 5 languages.
+Total: **2,243,368** lines of code across **6768** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 961,182 | 36,113 | 85,000 | 4098 |
-| Rust | 826,540 | 40,635 | 59,580 | 1218 |
-| Go | 208,564 | 8,360 | 15,724 | 466 |
-| Java | 112,305 | 2,739 | 10,279 | 321 |
-| Vue | 32,257 | 378 | 1,849 | 628 |
+| TypeScript | 971,642 | 36,417 | 86,119 | 4126 |
+| Rust | 832,168 | 40,810 | 59,629 | 1222 |
+| Go | 208,835 | 8,366 | 15,733 | 468 |
+| Java | 112,438 | 2,740 | 10,287 | 321 |
+| Vue | 32,457 | 377 | 1,855 | 631 |
 
 ## Source
 
@@ -32,77 +32,77 @@ Total: **2,225,734** lines of code across **6731** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.6.78-beta.20261205.1` (2026-12-02)
-- **Last commit**: 2026-12-06
+- **Latest**: `v0.6.79-beta.20261207.1` (2026-12-06)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 32,505 · **Forks**: 2,979 · **Open issues**: 9,763 · **Contributors**: 460
+- **Stars**: 32,697 · **Forks**: 3,002 · **Open issues**: 9,846 · **Contributors**: 465
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 5670 · **Open PRs**: 201 · **Closed issues**: 7994 · **Open issues**: 1769 · **Commits**: 10438
+- **Releases**: 473 · **Merged PRs**: 5730 · **Open PRs**: 241 · **Closed issues**: 8039 · **Open issues**: 1807 · **Commits**: 10511
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 51 | 721 | 106 | 504 | 458 | 1215 |
-| last60d | 2026-10-07 | 99 | 2005 | 170 | 1688 | 1028 | 2411 |
-| 90d | 2026-09-07 | 99 | 3170 | 187 | 2910 | 1294 | 4013 |
-| last180d | 2026-06-09 | 100 | 5508 | 201 | 7258 | 1756 | 8422 |
-| 360d | 2025-12-11 | 100 | 5666 | 201 | 7994 | 1769 | 10589 |
-| last720d | 2024-12-16 | 100 | 5666 | 201 | 7994 | 1769 | 10438 |
+| 30d | 2026-11-08 | 48 | 750 | 148 | 526 | 506 | 1326 |
+| last60d | 2026-10-09 | 99 | 1942 | 209 | 1546 | 1031 | 2522 |
+| 90d | 2026-09-09 | 99 | 3156 | 227 | 2819 | 1308 | 4124 |
+| last180d | 2026-06-11 | 100 | 5550 | 241 | 7201 | 1783 | 8533 |
+| 360d | 2025-12-13 | 100 | 5726 | 241 | 8039 | 1807 | 10700 |
+| last720d | 2024-12-18 | 100 | 5726 | 241 | 8039 | 1807 | 10511 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [DBX-0.6.77-1.x86_64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX-0.6.77-1.x86_64.rpm) | 48.9 MiB | `runtime/rpm/x86_64` |
-| [DBX-0.6.77-beta.20261201.1-1.x86_64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX-0.6.77-beta.20261201.1-1.x86_64.rpm) | 48.9 MiB | `runtime/rpm/x86_64` |
-| [dbx-jdbc-plugin-0.1.57.zip](https://github.com/t8y2/dbx/releases/download/v0.6.77/dbx-jdbc-plugin-0.1.57.zip) | 9.3 MiB | `other` |
-| [dbx-jdbc-plugin-latest.zip](https://github.com/t8y2/dbx/releases/download/v0.6.77/dbx-jdbc-plugin-latest.zip) | 9.3 MiB | `other` |
-| [dbx-web_0.6.77_x86_64-browser-static.zip](https://github.com/t8y2/dbx/releases/download/v0.6.77/dbx-web_0.6.77_x86_64-browser-static.zip) | 42.1 MiB | `other` |
-| [dbx-web_0.6.77_x86_64-browser-static.zip.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.77/dbx-web_0.6.77_x86_64-browser-static.zip.sha256) | 66 B | `other` |
-| [DBX_0.6.77-beta.20261201.1_amd64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_amd64.AppImage) | 119.6 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_amd64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_amd64.deb) | 48.9 MiB | `runtime/deb/amd64` |
-| [DBX_0.6.77-beta.20261201.1_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_arm64-setup.exe) | 31.2 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_arm64.app.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_arm64.app.tar.gz) | 45.1 MiB | `native/linux/arm64` |
-| [DBX_0.6.77-beta.20261201.1_arm64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_arm64.AppImage) | 116.3 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_arm64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_arm64.deb) | 47.2 MiB | `runtime/deb/arm64` |
-| [DBX_0.6.77-beta.20261201.1_arm64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_arm64.dmg) | 44.7 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_arm64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_arm64.rpm) | 47.2 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_arm64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_arm64_en-US.msi) | 41.8 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_fnos.fpk](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_fnos.fpk) | 79.3 KiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_fnos.fpk.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_fnos.fpk.sha256) | 102 B | `other` |
-| [DBX_0.6.77-beta.20261201.1_x64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_x64-setup.exe) | 33.9 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_x64.dmg) | 49.7 MiB | `other` |
-| [DBX_0.6.77-beta.20261201.1_x64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77-beta.20261201.1_x64_en-US.msi) | 44.0 MiB | `other` |
-| [DBX_0.6.77_amd64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_amd64.AppImage) | 119.6 MiB | `other` |
-| [DBX_0.6.77_amd64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_amd64.deb) | 48.9 MiB | `runtime/deb/amd64` |
-| [DBX_0.6.77_arm64-browser-static.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64-browser-static.tar.gz) | 42.1 MiB | `native/linux/arm64` |
-| [DBX_0.6.77_arm64-browser-static.tar.gz.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64-browser-static.tar.gz.sha256) | 105 B | `other` |
-| [DBX_0.6.77_arm64-portable.zip](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64-portable.zip) | 42.5 MiB | `other` |
-| [DBX_0.6.77_arm64-portable.zip.sig](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64-portable.zip.sig) | 420 B | `other` |
-| [DBX_0.6.77_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64-setup.exe) | 31.2 MiB | `other` |
-| [DBX_0.6.77_arm64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64.AppImage) | 116.3 MiB | `other` |
-| [DBX_0.6.77_arm64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64.deb) | 47.2 MiB | `runtime/deb/arm64` |
-| [DBX_0.6.77_arm64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64.dmg) | 44.7 MiB | `other` |
-| [DBX_0.6.77_arm64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64.rpm) | 47.2 MiB | `other` |
-| [DBX_0.6.77_arm64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_arm64_en-US.msi) | 41.8 MiB | `other` |
-| [DBX_0.6.77_x64-browser-static.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-browser-static.tar.gz) | 44.0 MiB | `native/unknown` |
-| [DBX_0.6.77_x64-browser-static.tar.gz.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-browser-static.tar.gz.sha256) | 103 B | `other` |
-| [DBX_0.6.77_x64-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-offline-setup.exe) | 318.2 MiB | `other` |
-| [DBX_0.6.77_x64-portable.zip](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-portable.zip) | 44.5 MiB | `other` |
-| [DBX_0.6.77_x64-portable.zip.sig](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-portable.zip.sig) | 416 B | `other` |
-| [DBX_0.6.77_x64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-setup.exe) | 33.9 MiB | `other` |
-| [DBX_0.6.77_x64-win7-server2008r2-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-win7-server2008r2-offline-setup.exe) | 180.6 MiB | `other` |
-| [DBX_0.6.77_x64-win7-server2008r2-offline-setup.exe.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64-win7-server2008r2-offline-setup.exe.sha256) | 118 B | `other` |
-| [DBX_0.6.77_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64.dmg) | 49.7 MiB | `other` |
-| [DBX_0.6.77_x64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64_en-US.msi) | 44.0 MiB | `other` |
-| [DBX_x64.app.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_x64.app.tar.gz) | 49.9 MiB | `native/unknown` |
-| [latest.json](https://github.com/t8y2/dbx/releases/download/v0.6.77/latest.json) | 24.0 KiB | `other` |
+| [DBX-0.6.78-1.x86_64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX-0.6.78-1.x86_64.rpm) | 49.6 MiB | `runtime/rpm/x86_64` |
+| [DBX-0.6.78-beta.20261206.1-1.x86_64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX-0.6.78-beta.20261206.1-1.x86_64.rpm) | 49.6 MiB | `runtime/rpm/x86_64` |
+| [dbx-jdbc-plugin-0.1.58.zip](https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-jdbc-plugin-0.1.58.zip) | 9.3 MiB | `other` |
+| [dbx-jdbc-plugin-latest.zip](https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-jdbc-plugin-latest.zip) | 9.3 MiB | `other` |
+| [dbx-web_0.6.78_x86_64-browser-static.zip](https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-web_0.6.78_x86_64-browser-static.zip) | 42.9 MiB | `other` |
+| [dbx-web_0.6.78_x86_64-browser-static.zip.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-web_0.6.78_x86_64-browser-static.zip.sha256) | 66 B | `other` |
+| [DBX_0.6.78-beta.20261206.1_amd64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_amd64.AppImage) | 120.3 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_amd64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_amd64.deb) | 49.6 MiB | `runtime/deb/amd64` |
+| [DBX_0.6.78-beta.20261206.1_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64-setup.exe) | 31.9 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_arm64.app.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.app.tar.gz) | 45.8 MiB | `native/linux/arm64` |
+| [DBX_0.6.78-beta.20261206.1_arm64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.AppImage) | 117.0 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_arm64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.deb) | 47.9 MiB | `runtime/deb/arm64` |
+| [DBX_0.6.78-beta.20261206.1_arm64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.dmg) | 45.4 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_arm64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.rpm) | 47.9 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_arm64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64_en-US.msi) | 42.6 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_fnos.fpk](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_fnos.fpk) | 79.3 KiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_fnos.fpk.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_fnos.fpk.sha256) | 102 B | `other` |
+| [DBX_0.6.78-beta.20261206.1_x64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_x64-setup.exe) | 34.5 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_x64.dmg) | 50.5 MiB | `other` |
+| [DBX_0.6.78-beta.20261206.1_x64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_x64_en-US.msi) | 44.8 MiB | `other` |
+| [DBX_0.6.78_amd64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_amd64.AppImage) | 120.3 MiB | `other` |
+| [DBX_0.6.78_amd64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_amd64.deb) | 49.6 MiB | `runtime/deb/amd64` |
+| [DBX_0.6.78_arm64-browser-static.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-browser-static.tar.gz) | 42.9 MiB | `native/linux/arm64` |
+| [DBX_0.6.78_arm64-browser-static.tar.gz.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-browser-static.tar.gz.sha256) | 105 B | `other` |
+| [DBX_0.6.78_arm64-portable.zip](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-portable.zip) | 43.2 MiB | `other` |
+| [DBX_0.6.78_arm64-portable.zip.sig](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-portable.zip.sig) | 420 B | `other` |
+| [DBX_0.6.78_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-setup.exe) | 31.9 MiB | `other` |
+| [DBX_0.6.78_arm64.AppImage](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.AppImage) | 117.0 MiB | `other` |
+| [DBX_0.6.78_arm64.deb](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.deb) | 47.9 MiB | `runtime/deb/arm64` |
+| [DBX_0.6.78_arm64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.dmg) | 45.4 MiB | `other` |
+| [DBX_0.6.78_arm64.rpm](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.rpm) | 47.9 MiB | `other` |
+| [DBX_0.6.78_arm64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64_en-US.msi) | 42.6 MiB | `other` |
+| [DBX_0.6.78_x64-browser-static.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-browser-static.tar.gz) | 44.8 MiB | `native/unknown` |
+| [DBX_0.6.78_x64-browser-static.tar.gz.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-browser-static.tar.gz.sha256) | 103 B | `other` |
+| [DBX_0.6.78_x64-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-offline-setup.exe) | 319.2 MiB | `other` |
+| [DBX_0.6.78_x64-portable.zip](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-portable.zip) | 45.3 MiB | `other` |
+| [DBX_0.6.78_x64-portable.zip.sig](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-portable.zip.sig) | 416 B | `other` |
+| [DBX_0.6.78_x64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-setup.exe) | 34.5 MiB | `other` |
+| [DBX_0.6.78_x64-win7-server2008r2-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-win7-server2008r2-offline-setup.exe) | 181.2 MiB | `other` |
+| [DBX_0.6.78_x64-win7-server2008r2-offline-setup.exe.sha256](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-win7-server2008r2-offline-setup.exe.sha256) | 118 B | `other` |
+| [DBX_0.6.78_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64.dmg) | 50.5 MiB | `other` |
+| [DBX_0.6.78_x64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64_en-US.msi) | 44.8 MiB | `other` |
+| [DBX_x64.app.tar.gz](https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_x64.app.tar.gz) | 50.6 MiB | `native/unknown` |
+| [latest.json](https://github.com/t8y2/dbx/releases/download/v0.6.78/latest.json) | 36.8 KiB | `other` |
 
 ## Improve this data
 
@@ -113,4 +113,4 @@ Install metadata for dbx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:30:07Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:19:10Z._
