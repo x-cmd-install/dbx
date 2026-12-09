@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 52009522,
       "digest": "sha256:81b72e3730f0e810fd7306ca5075773ade03adee62d6a6ef43c4d3c7d21fa999",
-      "download_count": 78,
+      "download_count": 131,
       "created_at": "2026-12-07T09:46:29Z",
       "updated_at": "2026-12-07T09:46:31Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX-0.6.78-1.x86_64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 52009522,
       "digest": "sha256:81b72e3730f0e810fd7306ca5075773ade03adee62d6a6ef43c4d3c7d21fa999",
-      "download_count": 54,
+      "download_count": 74,
       "created_at": "2026-12-06T19:05:42Z",
       "updated_at": "2026-12-06T19:05:44Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX-0.6.78-beta.20261206.1-1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9779274,
       "digest": "sha256:55a91853d1f2594d61bd9e33321ac73fb7bb1ee11b671407cdf46593ff56f2a6",
-      "download_count": 79,
+      "download_count": 98,
       "created_at": "2026-12-06T20:08:19Z",
       "updated_at": "2026-12-06T20:08:20Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-jdbc-plugin-0.1.58.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9779274,
       "digest": "sha256:55a91853d1f2594d61bd9e33321ac73fb7bb1ee11b671407cdf46593ff56f2a6",
-      "download_count": 1031,
+      "download_count": 1501,
       "created_at": "2026-12-06T20:08:19Z",
       "updated_at": "2026-12-06T20:08:20Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-jdbc-plugin-latest.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 44945949,
       "digest": "sha256:f0fc8a7c49abf0236f64ebd368e649aee36437239f00caf36654c91b609df0c7",
-      "download_count": 218,
+      "download_count": 295,
       "created_at": "2026-12-07T08:54:13Z",
       "updated_at": "2026-12-07T08:54:15Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-web_0.6.78_x86_64-browser-static.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 66,
       "digest": "sha256:bfc3e5e6eb9eb6d38da7ad01660a7034f96bfbd9a9ac40b8574f8b9b0cdc00aa",
-      "download_count": 23,
+      "download_count": 104,
       "created_at": "2026-12-07T08:54:13Z",
       "updated_at": "2026-12-07T08:54:14Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/dbx-web_0.6.78_x86_64-browser-static.zip.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 126130680,
       "digest": "sha256:a0888de60e40579cb0974f8e2ae19d168d18ee8570dd55d1a2f80ae38bec78d1",
-      "download_count": 92,
+      "download_count": 121,
       "created_at": "2026-12-06T19:05:45Z",
       "updated_at": "2026-12-06T19:05:48Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_amd64.AppImage"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 52009854,
       "digest": "sha256:f6ed036d02c7426f5593a7b484db49871a6149f1f2dea00495e6b87788037ab6",
-      "download_count": 164,
+      "download_count": 387,
       "created_at": "2026-12-06T19:05:39Z",
       "updated_at": "2026-12-06T19:05:41Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 33398208,
       "digest": "sha256:eef934c86fa0747f37dcbbd644c7a9ef8daaa35272332e00983a819b7d8742d3",
-      "download_count": 90,
+      "download_count": 113,
       "created_at": "2026-12-06T19:41:56Z",
       "updated_at": "2026-12-06T19:41:57Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64-setup.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 48023043,
       "digest": "sha256:a3468ecda21efb1e34f85c86eb20ed2c599fe55d62ebd10fbe3458ec5fd47e08",
-      "download_count": 882,
+      "download_count": 1065,
       "created_at": "2026-12-06T19:59:02Z",
       "updated_at": "2026-12-06T19:59:04Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.app.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 122632712,
       "digest": "sha256:257fca49b8a3fd68d2d066b54d83463fb43eb85ae878a04bbf09a5b9228b2614",
-      "download_count": 64,
+      "download_count": 81,
       "created_at": "2026-12-06T19:32:26Z",
       "updated_at": "2026-12-06T19:32:30Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.AppImage"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 50266906,
       "digest": "sha256:379e5dfc94f03f0b8cf72c75ee58d73fe94cb12d9f9436a7ad3bfcaa6b027866",
-      "download_count": 60,
+      "download_count": 87,
       "created_at": "2026-12-06T19:32:19Z",
       "updated_at": "2026-12-06T19:32:21Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 47639431,
       "digest": "sha256:636fee894c9682fe2e134669e1b01e4fdad4d1fe14fe6b7585e9a3309c26ca7d",
-      "download_count": 144,
+      "download_count": 200,
       "created_at": "2026-12-06T19:58:59Z",
       "updated_at": "2026-12-06T19:59:02Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.dmg"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 50272951,
       "digest": "sha256:f0d5ff6f228dbc273f8aaff0e7071c3d8e2fc876335d67cc09c2ef5b0581062a",
-      "download_count": 44,
+      "download_count": 61,
       "created_at": "2026-12-06T19:32:22Z",
       "updated_at": "2026-12-06T19:32:24Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64.rpm"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 44642304,
       "digest": "sha256:ffab1028a8eec00ba8265a87a686a9dcc48be2eb460ec0a02f5602190e024d34",
-      "download_count": 65,
+      "download_count": 85,
       "created_at": "2026-12-06T19:41:53Z",
       "updated_at": "2026-12-06T19:41:54Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_arm64_en-US.msi"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 81235,
       "digest": "sha256:b34e94fd77f219d22fc90fece91bda159cea271a510fdd60d7cb962fa54fd8c9",
-      "download_count": 26,
+      "download_count": 30,
       "created_at": "2026-12-06T19:05:23Z",
       "updated_at": "2026-12-06T19:05:24Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_fnos.fpk"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:fcc7a701b517472d74200e7c27865f743d4f000e31e133fac7fbbbdb51d1a403",
-      "download_count": 24,
+      "download_count": 101,
       "created_at": "2026-12-06T19:05:23Z",
       "updated_at": "2026-12-06T19:05:24Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_fnos.fpk.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 36222592,
       "digest": "sha256:6c57b3455de133c9d1c53e96277bec347f70d990058329c0ee1a6efc547a0fe9",
-      "download_count": 3176,
+      "download_count": 4151,
       "created_at": "2026-12-06T19:39:39Z",
       "updated_at": "2026-12-06T19:39:41Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_x64-setup.exe"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 52949329,
       "digest": "sha256:ede787683f747fa8f271405f8ed069d07076f34bef610dbccb2ddb6c57be0f4f",
-      "download_count": 61,
+      "download_count": 90,
       "created_at": "2026-12-06T20:02:57Z",
       "updated_at": "2026-12-06T20:03:00Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_x64.dmg"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 46948352,
       "digest": "sha256:0fc56419cd72f4c5dba04af359278f0511d5fe1c36a75db5bbc15272673ab06a",
-      "download_count": 156,
+      "download_count": 190,
       "created_at": "2026-12-06T19:39:36Z",
       "updated_at": "2026-12-06T19:39:38Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78-beta.20261206.1_x64_en-US.msi"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 126130680,
       "digest": "sha256:a0888de60e40579cb0974f8e2ae19d168d18ee8570dd55d1a2f80ae38bec78d1",
-      "download_count": 96,
+      "download_count": 162,
       "created_at": "2026-12-07T09:46:08Z",
       "updated_at": "2026-12-07T09:46:11Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_amd64.AppImage"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 52009854,
       "digest": "sha256:f6ed036d02c7426f5593a7b484db49871a6149f1f2dea00495e6b87788037ab6",
-      "download_count": 309,
+      "download_count": 871,
       "created_at": "2026-12-07T09:46:18Z",
       "updated_at": "2026-12-07T09:46:20Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_amd64.deb"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 44966176,
       "digest": "sha256:44546c4ecb3b36bae2389797cd3a0e8f5dd7f7cf825e214747fc2804c6e1c272",
-      "download_count": 67,
+      "download_count": 102,
       "created_at": "2026-12-06T19:03:03Z",
       "updated_at": "2026-12-06T19:03:05Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-browser-static.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:93897218676850d34796716a6a0a80aea35054b31182fe504413f3f0a157b355",
-      "download_count": 26,
+      "download_count": 28,
       "created_at": "2026-12-06T19:03:03Z",
       "updated_at": "2026-12-06T19:03:03Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-browser-static.tar.gz.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 45297173,
       "digest": "sha256:3fbdadc8ad276c92b0094c90704cf36756f1e5c4fdc93253364ce1c7bf2a7b45",
-      "download_count": 67,
+      "download_count": 95,
       "created_at": "2026-12-06T19:42:14Z",
       "updated_at": "2026-12-06T19:42:16Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-portable.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 420,
       "digest": "sha256:88de60406aa6a1c853eca624183d97054df2d5363a7c3bd311f6d225047bc3d5",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-06T19:42:14Z",
       "updated_at": "2026-12-06T19:42:15Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-portable.zip.sig"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 33398208,
       "digest": "sha256:eef934c86fa0747f37dcbbd644c7a9ef8daaa35272332e00983a819b7d8742d3",
-      "download_count": 66,
+      "download_count": 98,
       "created_at": "2026-12-07T09:45:58Z",
       "updated_at": "2026-12-07T09:46:00Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-setup.exe"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 122632712,
       "digest": "sha256:257fca49b8a3fd68d2d066b54d83463fb43eb85ae878a04bbf09a5b9228b2614",
-      "download_count": 64,
+      "download_count": 91,
       "created_at": "2026-12-07T09:46:13Z",
       "updated_at": "2026-12-07T09:46:17Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.AppImage"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 50266906,
       "digest": "sha256:379e5dfc94f03f0b8cf72c75ee58d73fe94cb12d9f9436a7ad3bfcaa6b027866",
-      "download_count": 56,
+      "download_count": 90,
       "created_at": "2026-12-07T09:46:22Z",
       "updated_at": "2026-12-07T09:46:24Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.deb"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 47639431,
       "digest": "sha256:636fee894c9682fe2e134669e1b01e4fdad4d1fe14fe6b7585e9a3309c26ca7d",
-      "download_count": 218,
+      "download_count": 989,
       "created_at": "2026-12-07T09:45:49Z",
       "updated_at": "2026-12-07T09:45:51Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.dmg"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 50272951,
       "digest": "sha256:f0d5ff6f228dbc273f8aaff0e7071c3d8e2fc876335d67cc09c2ef5b0581062a",
-      "download_count": 40,
+      "download_count": 61,
       "created_at": "2026-12-07T09:46:26Z",
       "updated_at": "2026-12-07T09:46:27Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64.rpm"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 44642304,
       "digest": "sha256:ffab1028a8eec00ba8265a87a686a9dcc48be2eb460ec0a02f5602190e024d34",
-      "download_count": 37,
+      "download_count": 59,
       "created_at": "2026-12-07T09:46:04Z",
       "updated_at": "2026-12-07T09:46:06Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64_en-US.msi"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 46951262,
       "digest": "sha256:c823ade9cc8cdc6f7c0b2413fe79106b112db8590c0133d77a2b49bfccc2563c",
-      "download_count": 69,
+      "download_count": 113,
       "created_at": "2026-12-06T19:04:31Z",
       "updated_at": "2026-12-06T19:04:34Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-browser-static.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:c4951d34a3caae40f4dbb5b11f7d3159a38fa6e9b1a54fba9c1201750501de69",
-      "download_count": 26,
+      "download_count": 32,
       "created_at": "2026-12-06T19:04:31Z",
       "updated_at": "2026-12-06T19:04:32Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-browser-static.tar.gz.sha256"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 334750624,
       "digest": "sha256:8bc7bd68f0785cebb1b0ee212b4e51cd9624b7433a1f1ac63a2d71d79d95abef",
-      "download_count": 243,
+      "download_count": 378,
       "created_at": "2026-12-06T19:43:42Z",
       "updated_at": "2026-12-06T19:43:55Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-offline-setup.exe"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 47450525,
       "digest": "sha256:c4ab3990974843397eaf4fbc8504df37aea3aa7b24c060fb51374f9f53380e75",
-      "download_count": 15310,
+      "download_count": 29776,
       "created_at": "2026-12-06T19:44:04Z",
       "updated_at": "2026-12-06T19:44:07Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-portable.zip"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 416,
       "digest": "sha256:698b1a105d3d95fac2ebb07943e1e79a829921c1185a3874a2bed499c5ae478f",
-      "download_count": 15166,
+      "download_count": 29757,
       "created_at": "2026-12-06T19:44:04Z",
       "updated_at": "2026-12-06T19:44:04Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-portable.zip.sig"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 36222592,
       "digest": "sha256:6c57b3455de133c9d1c53e96277bec347f70d990058329c0ee1a6efc547a0fe9",
-      "download_count": 1150,
+      "download_count": 1911,
       "created_at": "2026-12-07T09:45:55Z",
       "updated_at": "2026-12-07T09:45:57Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-setup.exe"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 190022984,
       "digest": "sha256:e0c79480d6a60c063f5ac908a0fae5d8f759dae15238e7ecc3410a3f028998e4",
-      "download_count": 79,
+      "download_count": 124,
       "created_at": "2026-12-06T19:45:37Z",
       "updated_at": "2026-12-06T19:45:44Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-win7-server2008r2-offline-setup.exe"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 118,
       "digest": "sha256:f6a16821d94d10779e18c5d2a7cadcc4b27a8f1d8910f61738f08d370ef01905",
-      "download_count": 25,
+      "download_count": 27,
       "created_at": "2026-12-06T19:45:37Z",
       "updated_at": "2026-12-06T19:45:37Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-win7-server2008r2-offline-setup.exe.sha256"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 52949329,
       "digest": "sha256:ede787683f747fa8f271405f8ed069d07076f34bef610dbccb2ddb6c57be0f4f",
-      "download_count": 82,
+      "download_count": 160,
       "created_at": "2026-12-07T09:45:52Z",
       "updated_at": "2026-12-07T09:45:54Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64.dmg"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 46948352,
       "digest": "sha256:0fc56419cd72f4c5dba04af359278f0511d5fe1c36a75db5bbc15272673ab06a",
-      "download_count": 81,
+      "download_count": 113,
       "created_at": "2026-12-07T09:46:01Z",
       "updated_at": "2026-12-07T09:46:03Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64_en-US.msi"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 53099806,
       "digest": "sha256:9104b39bf1e72767ccfe9ad3d00cdb8235f95bee3a81176c439387442ee531d7",
-      "download_count": 200,
+      "download_count": 236,
       "created_at": "2026-12-06T20:03:01Z",
       "updated_at": "2026-12-06T20:03:03Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_x64.app.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 37655,
       "digest": "sha256:c5476cc960f82d1ae81758d295b3ddaf70d5225a3df00a8e522985ba8f71a42a",
-      "download_count": 23714,
+      "download_count": 45257,
       "created_at": "2026-12-07T11:38:01Z",
       "updated_at": "2026-12-07T11:38:01Z",
       "browser_download_url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/latest.json"
