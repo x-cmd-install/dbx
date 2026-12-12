@@ -14,15 +14,15 @@ x install dbx
 
 ## Code insight
 
-Total: **2,276,523** lines of code across **6840** files in the top 5 languages.
+Total: **2,290,895** lines of code across **6884** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 985,084 | 38,070 | 88,180 | 4172 |
-| Rust | 850,434 | 41,786 | 60,900 | 1243 |
-| Go | 209,440 | 8,410 | 15,767 | 470 |
-| Java | 112,877 | 2,785 | 10,318 | 322 |
-| Vue | 32,719 | 379 | 1,862 | 633 |
+| TypeScript | 996,976 | 38,676 | 89,645 | 4215 |
+| Rust | 852,605 | 41,839 | 61,024 | 1244 |
+| Go | 209,561 | 8,497 | 15,776 | 470 |
+| Java | 113,037 | 2,785 | 10,341 | 322 |
+| Vue | 32,747 | 380 | 1,862 | 633 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **2,276,523** lines of code across **6840** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `packages-v0.4.151` (2026-12-10)
-- **Last commit**: 2026-12-11
+- **Latest**: `v0.6.80-beta.20261211.1` (2026-12-10)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 33,044 · **Forks**: 3,042 · **Open issues**: 9,991 · **Contributors**: 472
+- **Stars**: 33,093 · **Forks**: 3,015 · **Open issues**: 10,004 · **Contributors**: 475
 
 ## Totals (cumulative)
 
-- **Releases**: 478 · **Merged PRs**: 5820 · **Open PRs**: 258 · **Closed issues**: 8120 · **Open issues**: 1871 · **Commits**: 10614
+- **Releases**: 479 · **Merged PRs**: 5874 · **Open PRs**: 223 · **Closed issues**: 8169 · **Open issues**: 1835 · **Commits**: 10668
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 47 | 766 | 164 | 521 | 521 | 1439 |
-| last60d | 2026-10-12 | 99 | 1868 | 221 | 1510 | 1056 | 2635 |
-| 90d | 2026-09-12 | 99 | 3132 | 240 | 2751 | 1346 | 4237 |
-| last180d | 2026-06-14 | 100 | 5624 | 258 | 7222 | 1845 | 8646 |
-| 360d | 2025-12-16 | 100 | 5816 | 258 | 8120 | 1871 | 10813 |
-| last720d | 2024-12-21 | 100 | 5816 | 258 | 8120 | 1871 | 10614 |
+| 30d | 2026-11-12 | 46 | 802 | 129 | 536 | 470 | 1509 |
+| last60d | 2026-10-13 | 99 | 1869 | 179 | 1500 | 998 | 2705 |
+| 90d | 2026-09-13 | 99 | 3169 | 205 | 2791 | 1309 | 4307 |
+| last180d | 2026-06-15 | 100 | 5667 | 223 | 7226 | 1809 | 8716 |
+| 360d | 2025-12-17 | 100 | 5870 | 223 | 8169 | 1835 | 10883 |
+| last720d | 2024-12-22 | 100 | 5870 | 223 | 8169 | 1835 | 10668 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for dbx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:14:50Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:46:27Z._
