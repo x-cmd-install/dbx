@@ -1,0 +1,275 @@
+about:
+  description: "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。"
+  license: Apache-2.0
+  homepage: https://dbxio.com
+  head: 153e4b6
+  archived: false
+  latestVersion: "agents-v0.2.183"
+  latestRelease: "agents-v0.2.183"
+  latestPrerelease: "v0.6.87-beta.20270101.2"
+  collectedAt: 2027-01-02T07:13:44Z
+timeline:
+  created: 2026-04-29
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 2027-01-01
+popularity:
+  star: 35696
+  watcher: 91
+  fork: 3207
+  release: 518
+  contributor: 539
+  pullRequest: 7919
+  issue: 10633
+language:
+  Rust: 42063812
+  TypeScript: 33109556
+  Vue: 15847829
+  Java: 6440076
+  Go: 6404351
+  JavaScript: 701652
+  Python: 242937
+  CSS: 186370
+  HTML: 135952
+  Shell: 60882
+  NSIS: 48895
+  PHP: 35734
+  Nix: 19926
+  PowerShell: 13613
+  Dockerfile: 11910
+  Makefile: 5444
+  TSQL: 4513
+  Batchfile: 3666
+  Svelte: 2031
+  C: 1316
+  Ruby: 1124
+totalBytes: 105341589
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 53
+    mergedPR: 1048
+    openPR: 470
+    closedIssue: 574
+    openIssue: 343
+    commit: 1545
+  last60d:
+    since: 2026-11-03
+    release: 99
+    mergedPR: 1867
+    openPR: 510
+    closedIssue: 1350
+    openIssue: 654
+    commit: 2806
+  last90d:
+    since: 2026-10-04
+    release: 99
+    mergedPR: 3120
+    openPR: 557
+    closedIssue: 2619
+    openIssue: 998
+    commit: 4238
+  last180d:
+    since: 2026-07-06
+    release: 99
+    mergedPR: 6077
+    openPR: 586
+    closedIssue: 7135
+    openIssue: 1532
+    commit: 8826
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 6715
+    openPR: 587
+    closedIssue: 9047
+    openIssue: 1586
+    commit: 11968
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 6715
+    openPR: 587
+    closedIssue: 9047
+    openIssue: 1586
+    commit: 11623
+total:
+  release: 518
+  mergedPR: 6717
+  openPR: 587
+  closedIssue: 9047
+  openIssue: 1586
+  commit: 11623
+---
+path: /home/runner/.x-repo/github.com/t8y2/dbx
+collectedAt: 2027-01-02T07:15:21Z
+loc:
+  Rust:
+    code: 935316
+    comments: 55830
+    blanks: 66435
+    files: 1350
+  TypeScript:
+    code: 806889
+    comments: 35271
+    blanks: 61535
+    files: 3524
+  Go:
+    code: 221273
+    comments: 10445
+    blanks: 16644
+    files: 522
+  Java:
+    code: 123966
+    comments: 3029
+    blanks: 11291
+    files: 342
+  Vue:
+    code: 34809
+    comments: 389
+    blanks: 1958
+    files: 672
+  Json:
+    code: 28443
+    comments: 0
+    blanks: 13
+    files: 121
+  Yaml:
+    code: 18826
+    comments: 58
+    blanks: 2783
+    files: 164
+  JavaScript:
+    code: 14991
+    comments: 507
+    blanks: 1026
+    files: 112
+  Css:
+    code: 7154
+    comments: 451
+    blanks: 1079
+    files: 14
+  Tsx:
+    code: 6223
+    comments: 81
+    blanks: 463
+    files: 44
+  Python:
+    code: 4823
+    comments: 58
+    blanks: 603
+    files: 22
+  Toml:
+    code: 2391
+    comments: 199
+    blanks: 400
+    files: 60
+  Svg:
+    code: 2304
+    comments: 220
+    blanks: 37
+    files: 230
+  Sh:
+    code: 1820
+    comments: 365
+    blanks: 228
+    files: 31
+  Kotlin:
+    code: 893
+    comments: 113
+    blanks: 123
+    files: 8
+  Php:
+    code: 881
+    comments: 27
+    blanks: 90
+    files: 2
+  Html:
+    code: 832
+    comments: 1
+    blanks: 81
+    files: 9
+  PowerShell:
+    code: 559
+    comments: 43
+    blanks: 57
+    files: 7
+  Batch:
+    code: 430
+    comments: 40
+    blanks: 64
+    files: 8
+  Sql:
+    code: 430
+    comments: 7
+    blanks: 49
+    files: 11
+  Nix:
+    code: 304
+    comments: 98
+    blanks: 38
+    files: 1
+  Dockerfile:
+    code: 132
+    comments: 22
+    blanks: 12
+    files: 3
+  Makefile:
+    code: 109
+    comments: 2
+    blanks: 29
+    files: 1
+  Bash:
+    code: 88
+    comments: 10
+    blanks: 20
+    files: 10
+  C:
+    code: 68
+    comments: 1
+    blanks: 8
+    files: 2
+  Zsh:
+    code: 41
+    comments: 2
+    blanks: 7
+    files: 1
+  Ruby:
+    code: 28
+    comments: 3
+    blanks: 7
+    files: 1
+  Prolog:
+    code: 27
+    comments: 0
+    blanks: 8
+    files: 1
+  Svelte:
+    code: 12
+    comments: 0
+    blanks: 3
+    files: 1
+  Xml:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 15529
+    blanks: 6305
+    files: 206
+  Text:
+    code: 0
+    comments: 297
+    blanks: 67
+    files: 4
+total:
+  code: 2478016
+  comments: 154068
+  blanks: 192078
+  files: 7485
+---
+
+---
